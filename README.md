@@ -43,11 +43,11 @@ cc -pthread experiments/exp09_thread_synchronization/01_pthread_create_exit.c -o
 
 ## Single File Curl Installer
 
-After this repository is pushed to GitHub, download the full lab bundle with a command like:
+Download the full lab bundle with:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/<owner>/<repo>/main/scripts/os_lab_all_in_one.sh -o os_lab_all_in_one.sh
+curl -fsSL https://raw.githubusercontent.com/InterstellarDev-x/os-lab-/main/scripts/os_lab_all_in_one.sh -o os_lab_all_in_one.sh
 bash os_lab_all_in_one.sh
 ```
 
-The exact raw GitHub URL is written to `links/curl-command.txt` after the remote repository is known.
+The same command is saved in `links/curl-command.txt`.
