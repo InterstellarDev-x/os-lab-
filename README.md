@@ -41,13 +41,13 @@ cc -pthread experiments/exp09_thread_synchronization/01_pthread_create_exit.c -o
 /tmp/thread01
 ```
 
-## Single File Curl Installer
+## Single Experiment Curl Installer
 
-Download the full lab bundle with:
+Download the installer and extract only one experiment folder:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/InterstellarDev-x/os-lab-/main/scripts/os_lab_all_in_one.sh -o os_lab_all_in_one.sh
-bash os_lab_all_in_one.sh
+bash os_lab_all_in_one.sh 1
 ```
 
-The same command is saved in `links/curl-command.txt`.
+Pass any number from `1` to `10`. The installer recreates `os_lab_assignments` and keeps only the selected experiment folder inside it. The same command is saved in `links/curl-command.txt`.

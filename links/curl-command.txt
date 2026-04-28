@@ -1,2 +1,4 @@
 curl -fsSL https://raw.githubusercontent.com/InterstellarDev-x/os-lab-/main/scripts/os_lab_all_in_one.sh -o os_lab_all_in_one.sh
-bash os_lab_all_in_one.sh
+bash os_lab_all_in_one.sh 1
+
+# Replace 1 with any experiment number from 1 to 10.
