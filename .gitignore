@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+gantt_chart.png
+fragmentation_graph.png
+resource_allocation_graph.dot
+thread_build_*

@@ -1,0 +1,6 @@
+Repository remote is not configured yet.
+
+After pushing to GitHub, use:
+
+curl -fsSL https://raw.githubusercontent.com/<owner>/<repo>/main/scripts/os_lab_all_in_one.sh -o os_lab_all_in_one.sh
+bash os_lab_all_in_one.sh
